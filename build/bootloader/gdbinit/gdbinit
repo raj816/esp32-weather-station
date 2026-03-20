@@ -1,0 +1,2 @@
+source /home/raj/projects/esp32-weather-station/build/bootloader/gdbinit/symbols
+source /home/raj/projects/esp32-weather-station/build/bootloader/gdbinit/connect
