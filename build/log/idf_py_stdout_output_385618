@@ -1,0 +1,108 @@
+Command: /home/raj/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/raj/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/raj/projects/esp32-weather-station/build/esp32-weather-station.elf /home/raj/projects/esp32-weather-station/build/bootloader/bootloader.elf -m '/home/raj/.espressif/python_env/idf6.1_py3.12_env/bin/python' '/home/raj/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15848
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1-dev-2938-g12f36a021f 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar 20 2026 18:20:51[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=20f70h (135024) map[0m
+[0;32mI (136) esp_image: segment 1: paddr=00030f98 vaddr=3ffb0000 size=047ach ( 18348) load[0m
+[0;32mI (143) esp_image: segment 2: paddr=0003574c vaddr=40080000 size=0a8cch ( 43212) load[0m
+[0;32mI (161) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=b567ch (743036) map[0m
+[0;32mI (426) esp_image: segment 4: paddr=000f56a4 vaddr=4008a8cc size=0d538h ( 54584) load[0m
+[0;32mI (449) esp_image: segment 5: paddr=00102be4 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (461) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (461) boot: Disabling RNG early entropy source...[0m
+[0;32mI (472) cpu_start: Multicore app[0m
+[0;32mI (480) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (480) cpu_start: Pro cpu start user code[0m
+[0;32mI (480) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (482) app_init: Application information:[0m
+[0;32mI (486) app_init: Project name:     esp32-weather-station[0m
+[0;32mI (491) app_init: App version:      4880f13-dirty[0m
+[0;32mI (495) app_init: Compile time:     Mar 20 2026 20:42:27[0m
+[0;32mI (500) app_init: ELF file SHA256:  6d48e89d5...[0m
+[0;32mI (505) app_init: ESP-IDF:          v6.1-dev-2938-g12f36a021f[0m
+[0;32mI (510) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (514) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (518) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (522) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (528) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (533) heap_init: At 3FFC75F8 len 00018A08 (98 KiB): DRAM[0m
+[0;32mI (538) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (544) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (549) heap_init: At 40097E04 len 000081FC (32 KiB): IRAM[0m
+[0;32mI (556) spi_flash: detected chip: generic[0m
+[0;32mI (558) spi_flash: flash io: dio[0m
+[0;32mI (563) main_task: Started on CPU0[0m
+[0;32mI (573) main_task: Calling app_main()[0m
+[0;32mI (573) MAIN: Starting display test...[0m
+[0;32mI (573) WIFI: Initializing WiFi...[0m
+[0;32mI (603) wifi:wifi driver task: 3ffcee30, prio:23, stack:6656, core=0[0m
+[0;32mI (603) wifi:wifi firmware version: 44738b4[0m
+[0;32mI (603) wifi:wifi certification version: v7.0[0m
+[0;32mI (603) wifi:config NVS flash: enabled[0m
+[0;32mI (603) wifi:config nano formatting: disabled[0m
+[0;32mI (613) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (613) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (623) wifi:Init management short buffer num: 32[0m
+[0;32mI (623) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (623) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (633) wifi:Init static rx buffer num: 10[0m
+[0;32mI (633) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (643) wifi_init: rx ba win: 6[0m
+[0;32mI (643) wifi_init: accept mbox: 6[0m
+[0;32mI (643) wifi_init: tcpip mbox: 32[0m
+[0;32mI (643) wifi_init: udp mbox: 6[0m
+[0;32mI (653) wifi_init: tcp mbox: 6[0m
+[0;32mI (653) wifi_init: tcp tx win: 5760[0m
+[0;32mI (653) wifi_init: tcp rx win: 5760[0m
+[0;32mI (663) wifi_init: tcp mss: 1440[0m
+[0;32mI (663) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (663) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (693) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;33mW (693) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (753) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (773) wifi:mode : sta (00:70:07:0d:88:b0)[0m
+[0;32mI (773) wifi:enable tsf[0m
+[0;32mI (773) WIFI: Waiting for connection...[0m
+[0;32mI (773) WIFI: Connecting to WiFi...[0m
+[0;32mI (1713) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1713) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1733) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1753) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1943) wifi:connected with TELUS2082, aid = 33, channel 6, BW20, bssid = 84:90:0a:60:28:67[0m
+[0;32mI (1943) wifi:security: WPA2-PSK, phy: bgn, rssi: -55[0m
+[0;32mI (1953) wifi:pm start, type: 1[0m
+
+[0;32mI (1953) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1953) wifi:AP's beacon interval = 102400 us, DTIM period = 3[0m
+[0;32mI (3933) wifi:<ba-add>idx:0 (ifx:0, 84:90:0a:60:28:67), tid:0, ssn:1, winSize:64[0m
+[0;32mI (5483) wifi:<ba-add>idx:1 (ifx:0, 84:90:0a:60:28:67), tid:2, ssn:1, winSize:64[0m
+[0;32mI (6493) esp_netif_handlers: sta ip: 192.168.1.154, mask: 255.255.255.0, gw: 192.168.1.254[0m
+[0;32mI (6493) WIFI: Connected! IP: 192.168.1.154[0m
+[0;32mI (6493) WIFI: WiFi connected successfully![0m
+[0;32mI (6493) MAIN: WiFi Ready![0m
+[0;32mI (6493) DISPLAY: Initializing SPI bus...[0m
+[0;32mI (6623) DISPLAY: LCD initialized![0m
+[0;32mI (6623) DISPLAY: Touch initialized![0m
+[0;32mI (6633) DISPLAY: LVGL initialized![0m
+[0;32mI (12673) MAIN: Display test complete![0m

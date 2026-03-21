@@ -5,7 +5,7 @@
 #include "display_manager.h"
 #include "lvgl.h"
 #include "esp_log.h"
-
+#include "wifi_manager.h"
 static const char *TAG = "MAIN";
 
 static SemaphoreHandle_t lvgl_mutex;
@@ -29,6 +29,14 @@ void app_main(void) {
 
     lvgl_mutex = xSemaphoreCreateMutex();
 
+    wifi_manager_init();
+    if (wifi_manager_is_connected()) {
+        ESP_LOGI(TAG, "WiFi Ready!");
+    } 
+    else {
+        ESP_LOGE(TAG, "WiFi Failed!");
+    }
+    
     display_init();
 
     xTaskCreate(lvgl_task, "LVGL", 4096, NULL, 5, NULL);
