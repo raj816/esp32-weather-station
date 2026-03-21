@@ -1,0 +1,27 @@
+Command: ninja all
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /home/raj/projects/esp32-weather-station/build/bootloader && /home/raj/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/raj/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/raj/projects/esp32-weather-station/build/bootloader/bootloader.bin
+Bootloader binary size 0x6610 bytes. 0x9f0 bytes (9%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/display_manager.c.obj
+/home/raj/projects/esp32-weather-station/main/display_manager.c: In function 'lvgl_touch_cb':
+/home/raj/projects/esp32-weather-station/main/display_manager.c:42:5: warning: 'esp_lcd_touch_get_coordinates' is deprecated: This API will be removed in version 2.0.0. Use esp_lcd_touch_get_data instead! [-Wdeprecated-declarations]
+   42 |     esp_lcd_touch_get_coordinates(touch_handle, &touch_data[0].x, &touch_data[0].y,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/raj/projects/esp32-weather-station/managed_components/atanisoft__esp_lcd_touch_xpt2046/include/esp_lcd_touch_xpt2046.h:10,
+                 from /home/raj/projects/esp32-weather-station/main/display_manager.c:6:
+/home/raj/projects/esp32-weather-station/managed_components/espressif__esp_lcd_touch/include/esp_lcd_touch.h:317:6: note: declared here
+  317 | bool esp_lcd_touch_get_coordinates(esp_lcd_touch_handle_t tp, uint16_t *x, uint16_t *y, uint16_t *strength, uint8_t *point_num, uint8_t max_point_num);
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[5/9] Linking C static library esp-idf/main/libmain.a
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+[7/9] Linking CXX executable esp32-weather-station.elf
+[8/9] Generating binary image from built executable
+esptool v5.2.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+Generated /home/raj/projects/esp32-weather-station/build/esp32-weather-station.bin
+[9/9] cd /home/raj/projects/esp32-weather-station/build && /home/raj/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/raj/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/raj/projects/esp32-weather-station/build/partition_table/partition-table.bin /home/raj/projects/esp32-weather-station/build/esp32-weather-station.bin
+esp32-weather-station.bin binary size 0x5d970 bytes. Smallest app partition is 0x100000 bytes. 0xa2690 bytes (63%) free.

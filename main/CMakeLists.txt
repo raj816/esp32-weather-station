@@ -10,4 +10,8 @@ idf_component_register(
         esp_http_client
         esp_lcd
         nvs_flash
+        espressif__esp_lcd_ili9341
+        espressif__esp_lcd_touch
+        atanisoft__esp_lcd_touch_xpt2046
+        lvgl__lvgl
 )

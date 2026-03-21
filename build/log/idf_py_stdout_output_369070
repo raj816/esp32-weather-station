@@ -1,0 +1,306 @@
+Command: /home/raj/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/raj/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/raj/projects/esp32-weather-station/build/esp32-weather-station.elf /home/raj/projects/esp32-weather-station/build/bootloader/bootloader.elf -m '/home/raj/.espressif/python_env/idf6.1_py3.12_env/bin/python' '/home/raj/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15848
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1-dev-2938-g12f36a021f 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar 20 2026 18:20:51[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=102a8h ( 66216) map[0m
+[0;32mI (111) esp_image: segment 1: paddr=000202d0 vaddr=3ffb0000 size=02cc0h ( 11456) load[0m
+[0;32mI (116) esp_image: segment 2: paddr=00022f98 vaddr=40080000 size=0d080h ( 53376) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=3d094h (250004) map[0m
+[0;32mI (227) esp_image: segment 4: paddr=0006d0bc vaddr=4008d080 size=00924h (  2340) load[0m
+[0;32mI (229) esp_image: segment 5: paddr=0006d9e8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (238) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (238) boot: Disabling RNG early entropy source...[0m
+[0;32mI (253) cpu_start: Multicore app[0m
+[0;32mI (262) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (262) cpu_start: Pro cpu start user code[0m
+[0;32mI (262) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (264) app_init: Application information:[0m
+[0;32mI (268) app_init: Project name:     esp32-weather-station[0m
+[0;32mI (273) app_init: App version:      7f93eed-dirty[0m
+[0;32mI (277) app_init: Compile time:     Mar 20 2026 18:21:05[0m
+[0;32mI (282) app_init: ELF file SHA256:  223d00420...[0m
+[0;32mI (286) app_init: ESP-IDF:          v6.1-dev-2938-g12f36a021f[0m
+[0;32mI (292) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (296) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (300) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (304) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (310) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (315) heap_init: At 3FFC1FD0 len 0001E030 (120 KiB): DRAM[0m
+[0;32mI (320) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (326) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (331) heap_init: At 4008D9A4 len 0001265C (73 KiB): IRAM[0m
+[0;32mI (338) spi_flash: detected chip: generic[0m
+[0;32mI (340) spi_flash: flash io: dio[0m
+[0;32mI (345) main_task: Started on CPU0[0m
+[0;32mI (355) main_task: Calling app_main()[0m
+[0;32mI (355) MAIN: Starting display test...[0m
+[0;32mI (355) DISPLAY: Initializing SPI bus...[0m
+[0;32mI (475) DISPLAY: LCD initialized![0m
+[0;32mI (475) DISPLAY: Touch initialized![0m
+[0;32mI (475) DISPLAY: LVGL initialized![0m
+[0;32mI (6515) MAIN: Display test complete![0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15848
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1-dev-2938-g12f36a021f 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar 20 2026 18:20:51[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=102a8h ( 66216) map[0m
+[0;32mI (111) esp_image: segment 1: paddr=000202d0 vaddr=3ffb0000 size=02cc0h ( 11456) load[0m
+[0;32mI (116) esp_image: segment 2: paddr=00022f98 vaddr=40080000 size=0d080h ( 53376) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=3d094h (250004) map[0m
+[0;32mI (227) esp_image: segment 4: paddr=0006d0bc vaddr=4008d080 size=00924h (  2340) load[0m
+[0;32mI (229) esp_image: segment 5: paddr=0006d9e8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (238) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (238) boot: Disabling RNG early entropy source...[0m
+[0;32mI (253) cpu_start: Multicore app[0m
+[0;32mI (262) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (262) cpu_start: Pro cpu start user code[0m
+[0;32mI (262) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (264) app_init: Application information:[0m
+[0;32mI (268) app_init: Project name:     esp32-weather-station[0m
+[0;32mI (273) app_init: App version:      7f93eed-dirty[0m
+[0;32mI (277) app_init: Compile time:     Mar 20 2026 18:21:05[0m
+[0;32mI (282) app_init: ELF file SHA256:  223d00420...[0m
+[0;32mI (286) app_init: ESP-IDF:          v6.1-dev-2938-g12f36a021f[0m
+[0;32mI (292) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (296) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (300) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (304) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (310) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (315) heap_init: At 3FFC1FD0 len 0001E030 (120 KiB): DRAM[0m
+[0;32mI (320) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (326) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (331) heap_init: At 4008D9A4 len 0001265C (73 KiB): IRAM[0m
+[0;32mI (338) spi_flash: detected chip: generic[0m
+[0;32mI (340) spi_flash: flash io: dio[0m
+[0;32mI (345) main_task: Started on CPU0[0m
+[0;32mI (355) main_task: Calling app_main()[0m
+[0;32mI (355) MAIN: Starting display test...[0m
+[0;32mI (355) DISPLAY: Initializing SPI bus...[0m
+[0;32mI (475) DISPLAY: LCD initialized![0m
+[0;32mI (475) DISPLAY: Touch initialized![0m
+[0;32mI (475) DISPLAY: LVGL initialized![0m
+[0;32mI (6515) MAIN: Display test complete![0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15848
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1-dev-2938-g12f36a021f 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar 20 2026 18:20:51[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=102a8h ( 66216) map[0m
+[0;32mI (111) esp_image: segment 1: paddr=000202d0 vaddr=3ffb0000 size=02cc0h ( 11456) load[0m
+[0;32mI (116) esp_image: segment 2: paddr=00022f98 vaddr=40080000 size=0d080h ( 53376) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=3d094h (250004) map[0m
+[0;32mI (227) esp_image: segment 4: paddr=0006d0bc vaddr=4008d080 size=00924h (  2340) load[0m
+[0;32mI (229) esp_image: segment 5: paddr=0006d9e8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (238) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (238) boot: Disabling RNG early entropy source...[0m
+[0;32mI (253) cpu_start: Multicore app[0m
+[0;32mI (262) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (262) cpu_start: Pro cpu start user code[0m
+[0;32mI (262) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (264) app_init: Application information:[0m
+[0;32mI (268) app_init: Project name:     esp32-weather-station[0m
+[0;32mI (273) app_init: App version:      7f93eed-dirty[0m
+[0;32mI (277) app_init: Compile time:     Mar 20 2026 18:21:05[0m
+[0;32mI (282) app_init: ELF file SHA256:  223d00420...[0m
+[0;32mI (286) app_init: ESP-IDF:          v6.1-dev-2938-g12f36a021f[0m
+[0;32mI (292) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (296) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (300) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (304) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (310) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (315) heap_init: At 3FFC1FD0 len 0001E030 (120 KiB): DRAM[0m
+[0;32mI (320) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (326) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (331) heap_init: At 4008D9A4 len 0001265C (73 KiB): IRAM[0m
+[0;32mI (338) spi_flash: detected chip: generic[0m
+[0;32mI (340) spi_flash: flash io: dio[0m
+[0;32mI (345) main_task: Started on CPU0[0m
+[0;32mI (355) main_task: Calling app_main()[0m
+[0;32mI (355) MAIN: Starting display test...[0m
+[0;32mI (355) DISPLAY: Initializing SPI bus...[0m
+[0;32mI (475) DISPLAY: LCD initialized![0m
+[0;32mI (475) DISPLAY: Touch initialized![0m
+[0;32mI (475) DISPLAY: LVGL initialized![0m
+[0;32mI (6515) MAIN: Display test complete![0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15848
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1-dev-2938-g12f36a021f 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar 20 2026 18:20:51[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=102a8h ( 66216) map[0m
+[0;32mI (111) esp_image: segment 1: paddr=000202d0 vaddr=3ffb0000 size=02cc0h ( 11456) load[0m
+[0;32mI (116) esp_image: segment 2: paddr=00022f98 vaddr=40080000 size=0d080h ( 53376) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=3d094h (250004) map[0m
+[0;32mI (227) esp_image: segment 4: paddr=0006d0bc vaddr=4008d080 size=00924h (  2340) load[0m
+[0;32mI (229) esp_image: segment 5: paddr=0006d9e8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (238) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (238) boot: Disabling RNG early entropy source...[0m
+[0;32mI (253) cpu_start: Multicore app[0m
+[0;32mI (262) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (262) cpu_start: Pro cpu start user code[0m
+[0;32mI (262) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (264) app_init: Application information:[0m
+[0;32mI (268) app_init: Project name:     esp32-weather-station[0m
+[0;32mI (273) app_init: App version:      7f93eed-dirty[0m
+[0;32mI (277) app_init: Compile time:     Mar 20 2026 18:21:05[0m
+[0;32mI (282) app_init: ELF file SHA256:  223d00420...[0m
+[0;32mI (286) app_init: ESP-IDF:          v6.1-dev-2938-g12f36a021f[0m
+[0;32mI (292) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (296) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (300) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (304) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (310) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (315) heap_init: At 3FFC1FD0 len 0001E030 (120 KiB): DRAM[0m
+[0;32mI (320) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (326) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (331) heap_init: At 4008D9A4 len 0001265C (73 KiB): IRAM[0m
+[0;32mI (338) spi_flash: detected chip: generic[0m
+[0;32mI (340) spi_flash: flash io: dio[0m
+[0;32mI (345) main_task: Started on CPU0[0m
+[0;32mI (355) main_task: Calling app_main()[0m
+[0;32mI (355) MAIN: Starting display test...[0m
+[0;32mI (355) DISPLAY: Initializing SPI bus...[0m
+[0;32mI (475) DISPLAY: LCD initialized![0m
+[0;32mI (475) DISPLAY: Touch initialized![0m
+[0;32mI (475) DISPLAY: LVGL initialized![0m
+[0;32mI (6515) MAIN: Display test complete![0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15848
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1-dev-2938-g12f36a021f 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar 20 2026 18:20:51[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=102a8h ( 66216) map[0m
+[0;32mI (111) esp_image: segment 1: paddr=000202d0 vaddr=3ffb0000 size=02cc0h ( 11456) load[0m
+[0;32mI (116) esp_image: segment 2: paddr=00022f98 vaddr=40080000 size=0d080h ( 53376) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=3d094h (250004) map[0m
+[0;32mI (227) esp_image: segment 4: paddr=0006d0bc vaddr=4008d080 size=00924h (  2340) load[0m
+[0;32mI (229) esp_image: segment 5: paddr=0006d9e8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (238) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (238) boot: Disabling RNG early entropy source...[0m
+[0;32mI (253) cpu_start: Multicore app[0m
+[0;32mI (262) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (262) cpu_start: Pro cpu start user code[0m
+[0;32mI (262) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (264) app_init: Application information:[0m
+[0;32mI (268) app_init: Project name:     esp32-weather-station[0m
+[0;32mI (273) app_init: App version:      7f93eed-dirty[0m
+[0;32mI (277) app_init: Compile time:     Mar 20 2026 18:21:05[0m
+[0;32mI (282) app_init: ELF file SHA256:  223d00420...[0m
+[0;32mI (286) app_init: ESP-IDF:          v6.1-dev-2938-g12f36a021f[0m
+[0;32mI (292) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (296) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (300) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (304) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (310) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (315) heap_init: At 3FFC1FD0 len 0001E030 (120 KiB): DRAM[0m
+[0;32mI (320) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (326) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (331) heap_init: At 4008D9A4 len 0001265C (73 KiB): IRAM[0m
+[0;32mI (338) spi_flash: detected chip: generic[0m
+[0;32mI (340) spi_flash: flash io: dio[0m
+[0;32mI (345) main_task: Started on CPU0[0m
+[0;32mI (355) main_task: Calling app_main()[0m
+[0;32mI (355) MAIN: Starting display test...[0m
+[0;32mI (355) DISPLAY: Initializing SPI bus...[0m
+[0;32mI (475) DISPLAY: LCD initialized![0m
+[0;32mI (475) DISPLAY: Touch initialized![0m
+[0;32mI (475) DISPLAY: LVGL initialized![0m
+[0;32mI (6515) MAIN: Display test complete![0m
